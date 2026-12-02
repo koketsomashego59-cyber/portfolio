@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nico Koketso Mashego | Java Developer Portfolio</title>
+  <meta name="description" content="Single-page portfolio of Nico Koketso Mashego — Java Developer &amp; Systems Development student in Johannesburg, South Africa. Education, Java/Spring Boot projects, and contact details.">
+  <meta name="author" content="Nico Koketso Mashego">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nico Koketso Mashego | Java Developer">
+  <meta property="og:description" content="Java &amp; MySQL backend developer portfolio featuring education, GitHub projects, and contact details.">
+
+  <link rel="icon" type="image/png" href="assets/images/GBvDAEXBFQpxeHf7RRaqN88A.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('nico-theme');
+      document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Sticky Single-Page Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link active">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/27815826676" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+          WhatsApp
+        </a>
+        <a href="mailto:koketsomashego59@gmail.com" class="nav-icon-btn" aria-label="Email Nico" title="Email: koketsomashego59@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+        <a href="https://github.com/koketsomashego59-cyber" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="GitHub Profile" title="GitHub: koketsomashego59-cyber">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          </svg>
+        </a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <span class="theme-toggle-icon theme-icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================================================================
+         1. HERO & ABOUT ME
+         ================================================================ -->
+    <section id="about" class="portfolio-hero">
+      <div class="container">
+        <div class="portfolio-hero-grid">
+          <div class="portfolio-hero-copy">
+            
+
+            <h1 class="portfolio-hero-title">
+              Hello, am <span class="accent-text">Nico Koketso Mashego</span>
+            </h1>
+
+            <p class="portfolio-hero-lead">
+              I am a IT student I program using <strong>Java</strong> and <strong>MySQL</strong> for databases, building backend and enterprise-focused applications using the Spring Boot framework to build REST APIs and SOAP APIs.
+            </p>
+
+            <blockquote class="portfolio-hero-quote">
+              Currently, I hold a Matric and pursuing a IT <strong>Diploma a in Systems Development (2025–2027)</strong> at Boston City Campus.
+              <br> 
+            </blockquote>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">Explore Projects &darr;</a>
+              <a href="https://github.com/koketsomashego59-cyber" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg>
+                GitHub Profile
+              </a>
+              
+            </div>
+          </div>
+
+          <!-- Developer Profile Card -->
+          <aside class="hero-profile-card" aria-label="Developer Summary">
+            <div class="profile-card-top">
+              <div class="profile-avatar-ring">
+                <img src="https://avatars.githubusercontent.com/u/252011385?v=4" onerror="this.onerror=null;this.src='assets/images/GBvDAEXBFQpxeHf7RRaqN88A.png';" alt="Nico Koketso Mashego">
+              </div>
+              <div>
+                <h2 class="profile-card-name">Nico Koketso Mashego</h2>
+                <p class="profile-card-role">IT final year student</p>
+              </div>
+            </div>
+
+            <ul class="profile-meta-list">
+              <li>
+                <span class="profile-meta-label">Located:</span>
+                <span class="profile-meta-value">Benoni, Johannesburg</span>
+              </li>
+              <li>
+                <span class="profile-meta-label">Education:</span>
+                <span class="profile-meta-value">NSC Matric 2024 &middot;</span>
+              </li>
+              <li>
+                <span class="profile-meta-label">Tech Stack:</span>
+                <span class="profile-meta-value">Java · Spring Boot · MySQL</span>
+              </li>
+              <li>
+                <span class="profile-meta-label">Driver's Licence and ID:</span>
+                <span class="profile-meta-value">Yes</span>
+              </li>
+              <li>
+                <span class="profile-meta-label">GitHub:</span>
+                <span class="profile-meta-value">
+                  <a href="https://github.com/koketsomashego59-cyber" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue);">@koketsomashego59-cyber</a>
+                </span>
+              </li>
+            </ul>
+
+            <div>
+              <p style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); font-weight: 700; margin-bottom: 0.6rem;">
+                Tech Stack
+              </p>
+              <div class="profile-stack-chips">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Spring Boot</span>
+                <span class="tag-pill">MySQL</span>
+                <span class="tag-pill">Android Development</span>
+                <span class="tag-pill">Docker</span>
+                <span class="tag-pill">Git &amp; GitHub actions</span>
+                <span class="tag-pill">Postman</span>
+                <span class="tag-pill">Microsoft 365 CAT</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="stats-section" aria-label="Portfolio Highlights">
+      <div class="container">
+        <div class="stats-grid">
+        
+          <div class="stat-card">
+            <div class="stat-number">5<span class="plus">+</span></div>
+            <div class="stat-label">Java &amp; Spring Boot Repositories</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">2027</div>
+            <div class="stat-label">Expected Diploma Completion</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- ================================================================
+         2. EDUCATION (First main content section as requested)
+         ================================================================ -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education &amp; Results</h2>
+          <p class="section-desc">
+            Formal training in Systems Development, Java programming, SQL databases, and mobile application development.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- Primary Qualification: Boston City Campus -->
+          <article class="edu-card">
+            <div class="edu-header">
+              <img src="assets/images/GgvCqToIBWee850XySUKLVt1ofk.jpg" alt="Boston City Campus Logo" class="edu-logo">
+              <div>
+                <h3 class="edu-institution">Boston City Campus</h3>
+                <p class="edu-program">Diploma in Systems Development</p>
+              </div>
+            </div>
+
+            <div class="edu-meta-row">
+              <span class="badge badge-blue">2025 – 2027 (In Progress)</span>
+            </div>
+
+            <p class="edu-desc">
+              Because I could'nt get academic transcripts, please use the below grades as transcripts.
+            </p>
+
+            <div>
+              <p style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); font-weight: 700; margin-bottom: 0.75rem;">
+                Completed Module Results
+              </p>
+              <div class="edu-modules-grid">
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Android App Development</span>
+                  <span class="edu-module-mark">88%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Praxis 1 (HPX100-1)</span>
+                  <span class="edu-module-mark">78%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Praxis S2 (DB, SQL &amp; Java)</span>
+                  <span class="edu-module-mark">74%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Database Programming 2 (SQL)</span>
+                  <span class="edu-module-mark">72%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Computer Literacy Advanced</span>
+                  <span class="edu-module-mark">70%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Business Ethics</span>
+                  <span class="edu-module-mark">70%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Systems Development 1 (Java)</span>
+                  <span class="edu-module-mark">69%</span>
+                </div>
+                <div class="edu-module-item">
+                  <span class="edu-module-name">Technical Systems &amp; Support (A+)</span>
+                  <span class="edu-module-mark">62%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Secondary Qualification & Core Strengths -->
+          <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+            <article class="edu-card">
+              <div class="edu-header">
+                <div class="edu-icon-box" aria-hidden="true">🎓</div>
+                <div>
+                  <h3 class="edu-institution">Matric Certificate</h3>
+                  <p class="edu-program">National Senior Certificate</p>
+                </div>
+              </div>
+              <div class="edu-meta-row">
+                <span class="badge badge-orange">Completed 2024</span>
+              </div>
+              <p class="edu-desc">
+                Completed in 2024 and pursued Information Technology at Boston City Campus.
+              </p>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-header">
+                <img src="assets/images/HhwnSJzL1YjCgsk0lINU1L5FSI.jpg" alt="Microsoft 365" class="edu-logo" style="object-fit: cover; padding: 0;">
+                <div>
+                  <h3 class="edu-institution">Microsoft 365</h3>
+                  
+                </div>
+              </div>
+              <p class="edu-desc">
+                I have completed several Excel spreadsheet assignments and powerpoints, every assignment was typed through microsoft word.
+             </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Academic Result Screenshots (Lightbox) -->
+        <div class="transcript-subhead">
+          <div>
+            <h3>Verified Academic Transcripts</h3>
+            <p>Click any result sheet below to inspect full assessment breakdowns.</p>
+          </div>
+        </div>
+
+        <div class="progress-gallery">
+          <div class="progress-card" data-lightbox="assets/images/EYtVj6n7L5Mu4EKpRFUcvYviEtw.png" role="button" tabindex="0" aria-label="View Android App Development and Praxis S2 results">
+            <img src="assets/images/EYtVj6n7L5Mu4EKpRFUcvYviEtw.png" alt="Android App Development (88%) and Praxis S2 (74%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Android Dev (88%) &amp; Praxis S2 (74%)</span>
+              <span class="badge badge-emerald">2026</span>
+            </div>
+          </div>
+
+          <div class="progress-card" data-lightbox="assets/images/3ZAsjon2tK6qH7w8817y5oG1iM4.png" role="button" tabindex="0" aria-label="View Database Programming 2 and Business Ethics results">
+            <img src="assets/images/3ZAsjon2tK6qH7w8817y5oG1iM4.png" alt="Database Programming 2 (72%) and Business Ethics (70%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Database Prog 2 (72%) &amp; Ethics (70%)</span>
+              <span class="badge badge-blue">2026</span>
+            </div>
+          </div>
+
+          <div class="progress-card" data-lightbox="assets/images/nuTEJO9ayuEVOODlh2ZfqURgw.png" role="button" tabindex="0" aria-label="View Systems Development 1 Java results">
+            <img src="assets/images/nuTEJO9ayuEVOODlh2ZfqURgw.png" alt="Systems Development 1 Java (69%) and Academic Literacy (58%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Systems Dev 1 Java (69%)</span>
+              <span class="badge badge-blue">2025</span>
+            </div>
+          </div>
+
+          <div class="progress-card" data-lightbox="assets/images/TJT96v7eyz5emlE9bDJr3AJzY.png" role="button" tabindex="0" aria-label="View Praxis 1 and Computer Literacy Advanced results">
+            <img src="assets/images/TJT96v7eyz5emlE9bDJr3AJzY.png" alt="Praxis 1 (78%) and Computer Literacy Advanced (70%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Praxis 1 (78%) &amp; Comp Lit Adv (70%)</span>
+              <span class="badge badge-emerald">2025</span>
+            </div>
+          </div>
+
+          <div class="progress-card" data-lightbox="assets/images/w9K56acWZkXuWOUmnmy3OLeg1sE.png" role="button" tabindex="0" aria-label="View 2025 Jan-June semester results">
+            <img src="assets/images/w9K56acWZkXuWOUmnmy3OLeg1sE.png" alt="Computer Literacy Intro (63%) and IT Systems Management 1 (58%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Comp Lit Intro (63%) &amp; IT Mgmt (58%)</span>
+              <span class="badge badge-orange">2025</span>
+            </div>
+          </div>
+
+          <div class="progress-card" data-lightbox="assets/images/zvYvnV6jk1IIZzq6GgVuN4qZk.png" role="button" tabindex="0" aria-label="View Technical Systems and Support results">
+            <img src="assets/images/zvYvnV6jk1IIZzq6GgVuN4qZk.png" alt="Technical Systems and Support A+ (62%) Results" class="progress-thumb">
+            <div class="progress-info">
+              <span class="progress-caption">Tech Support A+ (62%) &amp; Biz Mgmt</span>
+              <span class="badge badge-orange">2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. PROJECTS (Followed by projects as requested)
+         ================================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">GitHub Showcase</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">
+            Enterprise-oriented Spring Boot APIs, web backends, and object-oriented Java applications hosted on my GitHub.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="spring">Spring Boot</button>
+          <button type="button" class="filter-btn" data-filter="oop">Java OOP</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: OrderProcessingApi -->
+          <article class="project-card" data-category="spring">
+            <div class="project-thumb-banner banner-spring">
+              <img src="assets/images/3.png" alt="Spring Boot">
+              <img src="assets/images/gPHP2ipQHbSf72db012fbPliM.png" alt="MySQL">
+              <span class="project-banner-badge">REST API</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Spring Boot · Backend</span>
+              <h3 class="project-name">OrderProcessingApi</h3>
+              <p class="project-description">
+                A Spring Boot-based application designed for managing and processing orders efficiently, complete with data persistence, exception handling, and automated tests.
+              </p>
+              <div class="project-tags">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Spring Boot</span>
+                <span class="tag-pill">Persistence</span>
+                <span class="tag-pill">Exception Handling</span>
+                <span class="tag-pill">Automated Tests</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span style="font-size: 0.82rem; color: var(--text-muted);">Enterprise API</span>
+              <a href="https://github.com/koketsomashego59-cyber/OrderProcessingApi" target="_blank" rel="noopener noreferrer" class="btn btn-github" style="padding: 0.5rem 1.05rem; font-size: 0.85rem;">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Municipality-spring-web -->
+          <article class="project-card" data-category="spring">
+            <div class="project-thumb-banner banner-web">
+              <img src="assets/images/3.png" alt="Spring Web">
+              <img src="assets/images/1l8wVukSoEXtRB5y2nie0RMBf4.png" alt="Java">
+              <span class="project-banner-badge">Web App</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Spring Boot · Web</span>
+              <h3 class="project-name">Municipality-spring-web</h3>
+              <p class="project-description">
+                A Spring-based web application built to explore municipal service workflows, controller routing, and backend Java web architecture.
+              </p>
+              <div class="project-tags">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Spring Web</span>
+                <span class="tag-pill">Spring Boot</span>
+                <span class="tag-pill">MVC</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span style="font-size: 0.82rem; color: var(--text-muted);">Web Backend</span>
+              <a href="https://github.com/koketsomashego59-cyber/Municipality-spring-web" target="_blank" rel="noopener noreferrer" class="btn btn-github" style="padding: 0.5rem 1.05rem; font-size: 0.85rem;">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Interfaces-OOP- -->
+          <article class="project-card" data-category="oop">
+            <div class="project-thumb-banner banner-java">
+              <img src="assets/images/1l8wVukSoEXtRB5y2nie0RMBf4.png" alt="Java">
+              <img src="assets/images/NetBeans.png" alt="NetBeans">
+              <span class="project-banner-badge">OOP 1/3</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Java OOP · NetBeans</span>
+              <h3 class="project-name">Interfaces-OOP</h3>
+              <p class="project-description">
+                Java NetBeans OOP application demonstrating interface contracts: Smartphone, Tablet, and Laptop classes all implement a shared <code>Price</code> interface with a <code>double price</code> method.
+              </p>
+              <div class="project-tags">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Interfaces</span>
+                <span class="tag-pill">Polymorphism</span>
+                <span class="tag-pill">NetBeans</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span style="font-size: 0.82rem; color: var(--text-muted);">OOP Series 1/3</span>
+              <a href="https://github.com/koketsomashego59-cyber/Interfaces-OOP-" target="_blank" rel="noopener noreferrer" class="btn btn-github" style="padding: 0.5rem 1.05rem; font-size: 0.85rem;">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Composition-OOP- -->
+          <article class="project-card" data-category="oop">
+            <div class="project-thumb-banner banner-java">
+              <img src="assets/images/1l8wVukSoEXtRB5y2nie0RMBf4.png" alt="Java">
+              <img src="assets/images/NetBeans.png" alt="NetBeans">
+              <span class="project-banner-badge">OOP 2/3</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Java OOP · NetBeans</span>
+              <h3 class="project-name">Composition-OOP</h3>
+              <p class="project-description">
+                A Composition Java NetBeans application demonstrating &ldquo;has-a&rdquo; object relationships, encapsulation, and clean modular software design.
+              </p>
+              <div class="project-tags">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Composition</span>
+                <span class="tag-pill">Encapsulation</span>
+                <span class="tag-pill">NetBeans</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span style="font-size: 0.82rem; color: var(--text-muted);">OOP Series 2/3</span>
+              <a href="https://github.com/koketsomashego59-cyber/Composition-OOP-" target="_blank" rel="noopener noreferrer" class="btn btn-github" style="padding: 0.5rem 1.05rem; font-size: 0.85rem;">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5: Inheritance-OOP -->
+          <article class="project-card" data-category="oop">
+            <div class="project-thumb-banner banner-java">
+              <img src="assets/images/1l8wVukSoEXtRB5y2nie0RMBf4.png" alt="Java">
+              <img src="assets/images/NetBeans.png" alt="NetBeans">
+              <span class="project-banner-badge">OOP 3/3</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Java OOP · NetBeans</span>
+              <h3 class="project-name">Inheritance-OOP</h3>
+              <p class="project-description">
+                Java OOP application demonstrating class hierarchies, method overriding, and reusable parent-child object structures.
+              </p>
+              <div class="project-tags">
+                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Inheritance</span>
+                <span class="tag-pill">Class Hierarchy</span>
+                <span class="tag-pill">NetBeans</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span style="font-size: 0.82rem; color: var(--text-muted);">OOP Series 3/3</span>
+              <a href="https://github.com/koketsomashego59-cyber/Inheritance-OOP" target="_blank" rel="noopener noreferrer" class="btn btn-github" style="padding: 0.5rem 1.05rem; font-size: 0.85rem;">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- GitHub Profile CTA -->
+        
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. CONTACT DETAILS (Followed by contact details as requested)
+         ================================================================ -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          
+          <h2 class="section-title">Thank You for viewing my portfolio</h2>
+          <p class="section-desc">
+            Although I am a student, I'm open to any work, I just havent been able to find any sort of employement such as internships, junior roles, and employment outside my field of study.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      
+
+
+      <p class="footer-copy">
+        &copy; Nico Koketso Mashego
+      </p>
+    </div> 
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
